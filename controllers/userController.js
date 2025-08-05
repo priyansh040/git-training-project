@@ -1,3 +1,4 @@
+
 export const getAllUsers = (req, res) => {
   console.log("Fetching all users...");
   res.status(200).json({
@@ -8,3 +9,4 @@ export const getAllUsers = (req, res) => {
     },
   });
 };
+
